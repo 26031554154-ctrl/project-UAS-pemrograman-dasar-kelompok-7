@@ -9,6 +9,6 @@ Manfaat:
 4. Membuat proses pemesanan lebih praktis dan efisien."
 
 Nama Anggota Kelompok 7:
-Anjar Dwi Kusuma 		(26032554032)
-Dinda Amira Yusrina Wibowo 	(26031554154)
-Hafidzah Rifka Zervinda 	(26031554174)
+1. Anjar Dwi Kusuma 		(26032554032)
+2. Dinda Amira Yusrina Wibowo 	(26031554154)
+3. Hafidzah Rifka Zervinda 	(26031554174)
